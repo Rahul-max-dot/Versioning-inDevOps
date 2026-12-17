@@ -1,0 +1,6 @@
+*.log
+.env
+*.pem
+*.tfstate*
+node_modules/
+.DS_Store
